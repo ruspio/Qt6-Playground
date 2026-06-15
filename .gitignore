@@ -1,0 +1,65 @@
+# Build directories
+build/
+build-*/
+cmake-build-*/
+out/
+bin/
+obj/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+
+# Qt Creator / Qt generated user files
+*.pro.user
+*.pro.user.*
+*.qbs.user
+*.qbs.user.*
+CMakeLists.txt.user
+CMakeLists.txt.user.*
+*.creator.user
+*.creator.user.*
+.qmake.stash
+
+# Generated Qt files
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+
+# Make / Ninja
+Makefile
+*.ninja
+.ninja_deps
+.ninja_log
+
+# Compiled binaries and libraries
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# Debug / logs
+*.log
+*.dmp
+*.stackdump
+
+# IDEs / editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
