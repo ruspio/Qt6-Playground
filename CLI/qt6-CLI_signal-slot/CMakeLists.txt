@@ -7,6 +7,7 @@ qt_standard_project_setup()
 
 qt_add_executable(qt6-CLI_signal-slot
     main.cpp
+    test.h test.cpp
 )
 
 target_link_libraries(qt6-CLI_signal-slot
